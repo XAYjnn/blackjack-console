@@ -32,4 +32,8 @@ public class Hand {
         return getValue()>21;
     }
 
+    public void clear(){
+        cards.clear();
+    }
+
 }
