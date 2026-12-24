@@ -40,7 +40,7 @@ public class Player {
     }
 
     public void clearRound(){
-        hand.clear();;
+        hand.clear();
         bet=0;
     }
 

@@ -27,7 +27,7 @@ package com.blackjack.model;
            if(this==ACE){
                return "A";
            }else if(this==JACK){
-               return "j";
+               return "J";
            }else if(this==QUEEN){
                return "Q";
            }else if(this==KING){
