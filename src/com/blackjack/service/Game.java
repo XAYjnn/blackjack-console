@@ -20,6 +20,7 @@ public class Game {
         this.view = view;
     }
 
+//开始
     public void start() {
         view.line("=========21点=========");
         view.line("初始筹码：" + player.getChips());
@@ -40,11 +41,12 @@ public class Game {
     }
 
 
+
     private void playRound() {
         player.clearRound();
         dealer.clearRound();
         deck.shuffle();
-        int bet = input.readInt("请下注（1~" + player.getChips() + "）：", 1, player.getChips());
+        int bet = input.readInt(  "请下注（1~" + player.getChips() + "）：", 1, player.getChips());
         player.placeBet(bet);
 
         player.getHand().add(deck.draw());
@@ -69,6 +71,7 @@ public class Game {
 
     }
 
+    // 玩家回合
     private void playPlayerTurn() {
         while (!player.getHand().isBust()) {
             String choice = input.readChoice("要牌(h) / 停牌(s)：", "h", "s");
@@ -81,6 +84,7 @@ public class Game {
     }
 
 
+    // 庄家回合
     private void playDealerTurn() {
         while (dealer.shouldHit()) {
             view.line("庄家不足 17 点，继续要牌");
@@ -90,6 +94,7 @@ public class Game {
         }
     }
 
+    // 结算
     private void settle() {
         int playerPoint = player.getHand().getValue();
         int dealerPoint = dealer.getHand().getValue();

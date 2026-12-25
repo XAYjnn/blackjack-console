@@ -1,5 +1,5 @@
 package com.blackjack.model;
-
+//花色
 public enum Suit {
     SPADE("♠"), HEART("♥"), CLUB("♣"), DIAMOND("♦");
 
@@ -9,6 +9,7 @@ public enum Suit {
         this.symbol = symbol;
     }
 
+    // 符号
     public String getSymbol() {
         return symbol;
     }

@@ -3,6 +3,8 @@ package com.blackjack.util;
 import java.util.Scanner;
 
 
+
+ // 控制台输入工具，输入不合法时提示并重新输入
 public class InputUtil {
     private final Scanner scanner;
 
@@ -10,6 +12,7 @@ public class InputUtil {
         this.scanner = scanner;
     }
 
+    // 读取 min 到 max
     public int readInt(String prompt,int min,int max){
         while (true){
             System.out.print(prompt);
@@ -36,6 +39,7 @@ public class InputUtil {
         }
     }
 
+    //读选项
     public String readChoice(String prompt,String option1,String option2){
         while (true){
             System.out.print(prompt);
